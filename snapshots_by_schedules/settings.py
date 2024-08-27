@@ -15,6 +15,8 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 from logging.handlers import RotatingFileHandler
+import logging
+import logging.config
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -42,7 +44,7 @@ LOGGING = {
     },
     'handlers': {
         'file': {
-            'level': 'DEBUG',
+            'level': 'INFO',
             'class': 'logging.handlers.RotatingFileHandler',
             'filename': os.path.join(BASE_DIR, 'django.log'),
             'maxBytes': 1024*1024*5,  # 5 MB
@@ -53,16 +55,26 @@ LOGGING = {
     'loggers': {
         'django': {
             'handlers': ['file'],
-            'level': 'DEBUG',
+            'level': 'INFO',
             'propagate': True,
         },
-        'celery': {
+        'app': { 
             'handlers': ['file'],
-            'level': 'DEBUG',
+            'level': 'INFO',
             'propagate': True,
         },
+
+        # 'celery': {
+        #     'handlers': ['file'],
+        #     'level': 'DEBUG',
+        #     'propagate': True,
+        # },
     },
 }
+
+# logging.config.dictConfig(LOGGING)
+# logger = logging.getLogger('app')
+# logger.error("Testing logging setup")
 
 
 # Quick-start development settings - unsuitable for production
@@ -83,7 +95,7 @@ DEBUG = True
 # Application definition
 
 INSTALLED_APPS = [
-    'app',
+    'app.apps.myAppConfig',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',

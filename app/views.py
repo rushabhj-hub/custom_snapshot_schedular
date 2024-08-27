@@ -5,14 +5,18 @@ from .script import get_vm_uuidsc,get_pe,get_vms_form_pe
 import json
 from datetime import datetime, timedelta
 from .tasks import take_snapshot
-from celery import shared_task
+#from celery import shared_task
 from django.utils import timezone
 from django.core.serializers.json import DjangoJSONEncoder
 from .email import send_email
 from django.utils.dateformat import format
 import pytz
+from django.conf import settings
 
+import logging
 
+# logger = logging.getLogger('app')
+logger = logging.getLogger(__name__)
 
 selected_items = []
 creds = []
@@ -32,12 +36,16 @@ def past_snapshots(request):
 
 def delete_snapshot_schedule(request, schedule_id):
     schedule = get_object_or_404(SnapshotSchedule, pk=schedule_id)
+    logging.info("Snapshot schedule deleted: %s", schedule.vm_name)
     schedule.delete()
+    #schedule.delete()
     return redirect('snapshot_schedule_list')
 
 
 def delete_past_schedule(request, schedule_id):
     schedule = get_object_or_404(SnapshotSchedule, pk=schedule_id)
+    
+    logging.info("Snapshot schedule deleted : %s", schedule.vm_name)
     schedule.delete()
     return redirect('past_snapshots')
 
@@ -56,7 +64,7 @@ def process_form(request):
         #print(creds)
         res = get_pe(creds=creds)
         if res is None:
-            print("PLEASE ENTER CORRECT PC CREDENTIALS")
+            logging.error("ERROR LOGGING INTO PC!")
             return render(request, 'error_page.html')  # Render the error page
         # Process the successful form submission
         return redirect('pe_creds')  # Redirect to the 'pe_creds' URL
@@ -145,7 +153,7 @@ def save_ss(request):
             snapshot_time = request.POST.get(f'snapshot_time_{selected_vms.index(vm_data) + 1}')
             snapshot_name = request.POST.get(f'snapshot_name_{selected_vms.index(vm_data) + 1}')
 
-            print(snapshot_date,snapshot_time)
+            #print(snapshot_date,snapshot_time)
             snapshot_schedule = SnapshotSchedule.objects.create(
                 vm_name=vm_name,
                 vm_uuid=vm_uuid,
@@ -159,6 +167,8 @@ def save_ss(request):
             # Store the task ID associated with the scheduled task
             #snapshot_schedule.task_id = schedule_snapshot_task(snapshot_schedule)
             snapshot_schedule.save()
+            print("VM: ", vm_name)
+            logging.info("Snapshot schedule created for VM: %s", vm_name)
         return redirect('snapshot_schedule_list')  # Redirect to a success page after saving
     else:
         return redirect('error_page')  # Redirect to
@@ -190,7 +200,7 @@ def check_ss():
     executes the snapshot if the schedule time has passed, and sends
     email notifications regarding the success or failure of the snapshot.
     """
-    print("Checking for snapshot schedules")
+    logging.info("\tChecking for snapshot schedules")
 
     # Get current date and time
     current_datetime = timezone.now()
@@ -207,7 +217,7 @@ def check_ss():
 
     # Check if there are no snapshot schedules
     if not snapshot_schedules:
-        print("No snapshot schedules found")
+        logging.info("\tNo snapshot schedules found")
         return None
 
     ist = pytz.timezone('Asia/Kolkata')
@@ -220,12 +230,12 @@ def check_ss():
 
         # Check if the scheduled datetime has passed
         if snapshot_datetime <= current_datetime:
-            print("Time matched.")
-            print("Current datetime:", current_datetime)
-            print("Snapshot scheduled datetime:", snapshot_datetime)
+            logging.info("\tTime matched for snapshot schedule: %s", snapshot_schedule.snapshot_name)
+            #print("Current datetime:", current_datetime)
+            #print("Snapshot scheduled datetime:", snapshot_datetime)
 
             # Call the take_snapshot function for this SnapshotSchedule
-            print("Attempting to Take Snapshot ")
+            logging.info("\tAttempting to Take Snapshot ")
             res = take_snapshot(snapshot_schedule.vm_uuid, snapshot_schedule.cluster_ip, snapshot_schedule.snapshot_name)
 
             if res is None:
@@ -239,7 +249,7 @@ def check_ss():
 
                 # Send failure email notification
                 send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name, message_info="failed")
-                print("Snapshot failed")
+                logging.info("\tSnapshot failed!!")
             else:
                 # If snapshot succeeded, update the schedule
                 snapshot_schedule.snapshot_taken = True
@@ -250,7 +260,7 @@ def check_ss():
 
                 # Send success email notification
                 send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name, message_info="success")
-                print("Snapshot success")
+                logging.info("\tSnapshot success!")
         else:
-            print("Time not matched.")
-            print(current_datetime, snapshot_datetime)
+            logging.info("\tTime not matched for snapshot schedule: %s", snapshot_schedule.snapshot_name)
+            #print(current_datetime, snapshot_datetime)

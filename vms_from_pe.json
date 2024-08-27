@@ -1,240 +1,352 @@
 [
     {
-        "vm_name": "Prism Central pc.2022.6.0.3",
-        "uuid": "2d2b8899-ec16-4548-be98-13160ed4e8af",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "Kubernetes_CC",
+        "uuid": "fc7fe339-09b0-4ea4-917a-1c61e0593262",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 1
     },
     {
-        "vm_name": "User01-MYSQL",
-        "uuid": "ff062af8-66e8-48d6-aad8-4d7685d155fb",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "Prism Central pc.2022.6.0.3",
+        "uuid": "c94d964f-a3f0-452f-bce6-b1b7f86b9ac2",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 2
     },
     {
-        "vm_name": "User01-WebServer",
-        "uuid": "3aa348f8-7f4a-4d1e-b5f3-08f80a341a94",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User01-MYSQL",
+        "uuid": "3d95fb0a-de8e-4de3-a2bc-c08fcb5bbda6",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 3
     },
     {
-        "vm_name": "User01-WinTools",
-        "uuid": "33b41d0e-b2c3-46f7-9f85-1b1bb0164087",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User01-WebServer",
+        "uuid": "f276ecbb-0bca-49b0-9ce0-7e032ef291a5",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 4
     },
     {
-        "vm_name": "User02-MYSQL",
-        "uuid": "635d9f85-7425-4290-8d90-6df7ef507e72",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User01-WinTools",
+        "uuid": "6b42b8fb-3647-4368-92f6-bfbf2b4dc483",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 5
     },
     {
-        "vm_name": "User02-WebServer",
-        "uuid": "332bb093-5ae4-4dbc-912a-afa09a9b7c75",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User02-MYSQL",
+        "uuid": "06ea2a60-d833-482e-a8ce-d12a0bd249b9",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 6
     },
     {
-        "vm_name": "User02-WinTools",
-        "uuid": "3ea6bbea-0d1c-4f61-a1f0-2fa776ea88a3",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User02-WebServer",
+        "uuid": "7df2db50-87bf-4f03-8fb6-ff21edd9b468",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 7
     },
     {
-        "vm_name": "User03-MYSQL",
-        "uuid": "ff39767b-3570-4be8-a817-5c120f17fe96",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User02-WinTools",
+        "uuid": "30fda546-2847-476c-9837-5a7796662129",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 8
     },
     {
-        "vm_name": "User03-WebServer",
-        "uuid": "afbb2e48-688a-4e40-a7fc-c1b9079dc00a",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User03-MYSQL",
+        "uuid": "264bed06-1164-4641-acf2-1d30a6ce1b92",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 9
     },
     {
-        "vm_name": "User03-WinTools",
-        "uuid": "c6ee708a-b2fc-4e05-9b2c-b809e2aa4958",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User03-WebServer",
+        "uuid": "c0291cd7-921b-41ef-80ad-25fb01d8095b",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 10
     },
     {
-        "vm_name": "User04-MYSQL",
-        "uuid": "6b0f798e-d68c-49de-b413-d05bac68d837",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User03-WinTools",
+        "uuid": "796863a5-5285-48c6-8a54-8acdc4f55d32",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 11
     },
     {
-        "vm_name": "User04-WebServer",
-        "uuid": "932cbfa8-b116-4e81-9979-f6ef077744c3",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User04-MYSQL",
+        "uuid": "7414abd5-16ca-4a96-8384-d4bf994d847e",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 12
     },
     {
-        "vm_name": "User04-WinTools",
-        "uuid": "bd1d7d9b-1da5-4feb-b901-8dd662341f53",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User04-WebServer",
+        "uuid": "15a5d57c-821d-4bdd-9a51-d97072767e2b",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 13
     },
     {
-        "vm_name": "User05-MYSQL",
-        "uuid": "6cce50a3-4077-4d42-93b0-1526cd5cefec",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User04-WinTools",
+        "uuid": "df8d3e5d-f6ac-4500-91c8-0c1a622414f6",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 14
     },
     {
-        "vm_name": "User05-WebServer",
-        "uuid": "1801b820-a447-4b6e-bcb7-d46c23dfd0eb",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User05-MYSQL",
+        "uuid": "7fcb463f-79fa-4675-932c-034e995e0390",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 15
     },
     {
-        "vm_name": "User05-WinTools",
-        "uuid": "e76b26aa-8b06-40a8-9aa7-230cf2c2d839",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User05-WebServer",
+        "uuid": "03d19870-e224-439e-97c7-b7ae550a4c81",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 16
     },
     {
-        "vm_name": "User06-MYSQL",
-        "uuid": "5eead036-2156-413b-891c-88621f0a8852",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User05-WinTools",
+        "uuid": "e0c46bec-7834-40b5-b22f-d0b70e78c559",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 17
     },
     {
-        "vm_name": "User06-WebServer",
-        "uuid": "ba9be4c2-5178-448f-bb5e-c96327f437e8",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User06-MYSQL",
+        "uuid": "b8267b52-6a77-474b-8b30-017f71c03dcb",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 18
     },
     {
-        "vm_name": "User06-WinTools",
-        "uuid": "16c7b8cc-8b84-4f45-b107-4674ca28f0f6",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User06-WebServer",
+        "uuid": "0a7ea53b-f4ea-4fdd-81c1-13a976338257",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 19
     },
     {
-        "vm_name": "User07-MYSQL",
-        "uuid": "1b9bd6a6-b2c5-4aa3-8613-b0118ea4204b",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User06-WinTools",
+        "uuid": "80f1087b-b6fa-4bfe-a5e8-b13f3d7ed5f6",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 20
     },
     {
-        "vm_name": "User07-WebServer",
-        "uuid": "6f3c8206-1834-4602-a56f-78a0df889800",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User07-MYSQL",
+        "uuid": "64cdfb91-9c6c-4715-be2c-4f60637a5f51",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 21
     },
     {
-        "vm_name": "User07-WinTools",
-        "uuid": "77bc969f-9386-48d1-a554-bc9fdc805a16",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User07-WebServer",
+        "uuid": "679a1255-ee09-4544-9895-f95f4f0292aa",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 22
     },
     {
-        "vm_name": "User08-MYSQL",
-        "uuid": "064bcbbb-5611-4379-8c70-77cc84cf22f4",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User07-WinTools",
+        "uuid": "4690541f-b5dd-4cc6-98a0-5567d2a5c8bb",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 23
     },
     {
-        "vm_name": "User08-WebServer",
-        "uuid": "787d7901-1857-4b36-b031-0adbd306dd6a",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User08-MYSQL",
+        "uuid": "4f1afb9a-af8d-4011-ac03-ee5ef637fe2f",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 24
     },
     {
-        "vm_name": "User08-WinTools",
-        "uuid": "5be4c3fb-3505-491b-83f6-14f15b5c1d8e",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User08-WebServer",
+        "uuid": "1d267ff1-563f-4fd0-80b0-d3e2358e0823",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 25
     },
     {
-        "vm_name": "User09-MYSQL",
-        "uuid": "052e8a06-40cd-48cc-9b59-7c417bb3e59c",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User08-WinTools",
+        "uuid": "5315345a-4f3f-4be5-9741-48d062e7d158",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 26
     },
     {
-        "vm_name": "User09-WebServer",
-        "uuid": "7ac53621-d5ac-4ddc-aeab-aeb4a4544ee9",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User09-MYSQL",
+        "uuid": "fcd399c0-978a-43e2-874c-09697be051e2",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 27
     },
     {
-        "vm_name": "User09-WinTools",
-        "uuid": "7b725102-9472-4310-b928-b59fa25e8d96",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User09-WebServer",
+        "uuid": "85efca7f-481a-4ffc-99a2-d7d32c24bac3",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 28
     },
     {
-        "vm_name": "User10-MYSQL",
-        "uuid": "a855b4cb-4208-4d75-86f3-785556113aed",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User09-WinTools",
+        "uuid": "62e18240-6e53-43b7-8100-ae6e38443540",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 29
     },
     {
-        "vm_name": "User10-WebServer",
-        "uuid": "39addc05-0454-4e1c-9f29-f446b9c9fb6a",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User10-MYSQL",
+        "uuid": "2b97a205-7f18-4cd2-8f95-cb14ad9b0aa9",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 30
     },
     {
-        "vm_name": "User10-WinTools",
-        "uuid": "ab5da612-11e3-43d1-b805-ce5b888b8a34",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User10-WebServer",
+        "uuid": "254b0d01-e80a-441f-96a4-37a38a9f221d",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 31
     },
     {
-        "vm_name": "autoad",
-        "uuid": "7e2843ec-37e9-4537-96b5-a96d0bd95a90",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "User10-WinTools",
+        "uuid": "be17d264-3ddc-4d63-af69-fe69dfea7cb6",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 32
     },
     {
-        "vm_name": "rush-gw",
-        "uuid": "a4cf022e-8294-49ea-b69e-0848458213e8",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "autoad",
+        "uuid": "f3ead7e7-41fa-4d36-b4cf-7ea789577f2a",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 33
     },
     {
-        "vm_name": "rush-vm",
-        "uuid": "6f703c7a-30ae-41ea-9cfe-70dad09dc45a",
-        "cip": "10.38.82.37",
-        "cluster_name": "PHX-POC310",
+        "vm_name": "karbon-helios-9c5824-etcd-0",
+        "uuid": "ed97fc62-29a4-4b30-8c2c-757b5dadcddc",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
         "index": 34
+    },
+    {
+        "vm_name": "karbon-helios-9c5824-etcd-1",
+        "uuid": "12081bd8-247a-487b-8bde-80e861292eb7",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 35
+    },
+    {
+        "vm_name": "karbon-helios-9c5824-etcd-2",
+        "uuid": "fc323530-803e-40da-bd69-3c3a8c2490d3",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 36
+    },
+    {
+        "vm_name": "karbon-helios-fb60ec-k8s-master-0",
+        "uuid": "5700f408-0d5a-47d0-9e40-633136cbd89d",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 37
+    },
+    {
+        "vm_name": "karbon-helios-fb60ec-k8s-master-1",
+        "uuid": "2575c88d-e66f-4c27-b882-04bc003f4d40",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 38
+    },
+    {
+        "vm_name": "karbon-helios-fb60ec-k8s-worker-0",
+        "uuid": "7ee730f7-c5e0-49af-a8f3-ceaf816c627e",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 39
+    },
+    {
+        "vm_name": "karbon-helios-fb60ec-k8s-worker-1",
+        "uuid": "04c3353a-0ac7-477d-b5d3-8e12c1c07975",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 40
+    },
+    {
+        "vm_name": "karbon-helios-fb60ec-k8s-worker-2",
+        "uuid": "c029f833-7e83-459f-9a22-555ce510b07d",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 41
+    },
+    {
+        "vm_name": "karbon-krypton-69699d-k8s-master-0",
+        "uuid": "5f61f77b-e8ff-4275-86d3-697bb0cd7040",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 42
+    },
+    {
+        "vm_name": "karbon-krypton-69699d-k8s-worker-0",
+        "uuid": "d2a5f934-64e5-438a-8e22-dfaa4068778f",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 43
+    },
+    {
+        "vm_name": "karbon-krypton-983f25-etcd-0",
+        "uuid": "a761c534-897c-4377-b988-b63d236cbd2c",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 44
+    },
+    {
+        "vm_name": "karbon-omkar-test-1b6afd-etcd-0",
+        "uuid": "e6cd725f-3448-4f15-a731-d6d6e9a30959",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 45
+    },
+    {
+        "vm_name": "karbon-omkar-test-82072f-k8s-master-0",
+        "uuid": "8e4e25ed-dfa2-4fbe-b5cc-7cee47eeaf78",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 46
+    },
+    {
+        "vm_name": "karbon-omkar-test-82072f-k8s-worker-0",
+        "uuid": "7adebe3d-18dd-41d6-8319-1dc62b95648a",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 47
+    },
+    {
+        "vm_name": "vm-0-240821-092926",
+        "uuid": "be3aa3ae-bd0e-4e04-ba52-bb6edc23a10e",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 48
+    },
+    {
+        "vm_name": "vm-240821-094602",
+        "uuid": "e846470d-3600-41ba-9ca6-96f700dc3e29",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 49
+    },
+    {
+        "vm_name": "vm-mysql-240821-104952",
+        "uuid": "d4d07e39-170a-42a1-87b3-48347c8c72b2",
+        "cip": "10.38.86.37",
+        "cluster_name": "PHX-POC314",
+        "index": 50
     }
 ]

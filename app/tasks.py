@@ -4,6 +4,9 @@ import urllib3
 import json
 import requests
 from .creds_handler import decrypt_text
+import logging
+
+logger = logging.getLogger('app')
 
 #@shared_task(bind=True)
 #def take_snapshot(self, uuid, cip, ss_name):
@@ -44,11 +47,12 @@ def take_snapshot(uuid, cip, ss_name):
             }
         ]
     }
-    print("Trying to take snapshot")
+    #print("Trying to take snapshot")
     response = requests.post(endpoint, auth=(user, passw), headers=headers, verify=False, data=json.dumps(body))
     if response.status_code == 201:
-        print("snapshot success")
+       # print("\tSnapshot success")
         return response
     else:
-        print("snapshot failed")
+       # print("\tSnapshot failed")
+        logging.info("Snapshot request failure: %d", response.status_code)
         return None

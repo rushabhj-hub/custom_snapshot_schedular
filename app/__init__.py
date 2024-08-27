@@ -1,3 +1,3 @@
-# myapp/__init__.py
+# # myapp/__init__.py
 
-default_app_config = 'app.apps.AppConfig'
+# default_app_config = 'app.apps.myAppConfig'

@@ -1,9 +1,12 @@
 import smtplib
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
+import logging
+
+logging = logging.getLogger('app')
 
 # Email configuration
-smtp_server = "mailrelay.corp.nutanix.com"
+smtp_server = "10.40.64.35"
 smtp_port = 25
 sender_email = "script_ss@nutanix.com"
 recipient_emails = ["rushabh.jain@nutanix.com"]
@@ -88,10 +91,14 @@ def send_email(vm_name, cluster_name, ss_name, message_info):
 
                 # Sending email
                 server.sendmail(sender_email, recipient_email, msg.as_string())
-                print(f"Email sent to {recipient_email}")
+                logging.info(f"Email sent to {recipient_email}")
+                #logging.info("Email sent to %s", recipient_email)
+
 
     except Exception as e:
-        print(f"An error occurred: {e}")
+        logging.error("An error occurred while sending the email.")
+        #print("An error occurred while sending the email.")
+        #print(f"An error occurred: {e}")
 
 # Example usage
 #send_email("John", "path/to/photo.jpg")

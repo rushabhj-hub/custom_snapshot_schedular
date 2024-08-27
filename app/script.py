@@ -6,6 +6,8 @@ from requests.auth import HTTPBasicAuth
 import csv
 from datetime import datetime
 from .creds_handler import encrypt_text, decrypt_text
+import logging
+logging = logging.getLogger('app')
 def get_vms_form_pe(uuid, ip, name):
     """
     Fetches VMs from a Prism Element (PE) cluster.
@@ -37,7 +39,8 @@ def get_vms_form_pe(uuid, ip, name):
     response = requests.get(endpoint, auth=(user, passw), headers=headers, verify=False)
     
     if response.status_code != 200:
-        print("Error in getting VMs for PE:", Pe_IP)
+        #print("Error in getting VMs for PE:", Pe_IP)
+        logging.error("Error in getting VMs for PE: %s", Pe_IP)
         return None
 
     for obj in response.json()["entities"]:
@@ -50,7 +53,7 @@ def get_vms_form_pe(uuid, ip, name):
         data.append(item)
         count += 1
 
-    print("TOTAL VMS FETCHED:", count)
+    logging.info("%d: VMs fetched from PE: %s", count, Pe_IP)
 
     data = sorted(data, key=lambda x: x.get('vm_name', ''))
     return data
@@ -84,8 +87,11 @@ def get_pe(creds):
             {"attribute": "external_ip_address"}
         ]
     }
-    response = requests.post(endpoint, auth=(user, passw), headers=headers, verify=False, data=json.dumps(body))
-    if response.status_code != 200:
+    try:
+        response = requests.post(endpoint, auth=(user, passw), headers=headers, verify=False, data=json.dumps(body))
+        if response.status_code != 200:
+            return None
+    except Exception:
         return None
 
     data = []
@@ -109,7 +115,7 @@ def get_pe(creds):
         data.append({"index": c, "uuid": uuid, "name": name, "ip": ip})
 
     with open("pe_list_generated.json", "w") as json_file:
-         print("Prism element data fetched from PC and saved in pe_list_generated.json.")
+         logging.info("Prism element data fetched from PC and saved in pe_list_generated.json.")
          json.dump(data, json_file, indent=4)
 
     with open("creds.json", "w") as j:
@@ -118,7 +124,7 @@ def get_pe(creds):
             "password": encrypt_text(passw)
         }
         json.dump(obj, j, indent=4)
-        print("Creds saved in creds.json")
+        logging.info("Creds saved in creds.json")
         
     return 1
 

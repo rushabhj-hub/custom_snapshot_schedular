@@ -12,28 +12,49 @@ from .email import send_email
 from django.utils.dateformat import format
 import pytz
 from django.conf import settings
+from django.contrib.auth import authenticate, login as auth_login
+from django.contrib.auth import logout as auth_logout
+
+from django.contrib.auth.forms import AuthenticationForm
+from django.shortcuts import render, redirect
+from django.contrib import messages
+
+
+from django.contrib.auth.views import LogoutView
+from django.contrib.auth.decorators import login_required
+
+
 
 import logging
-
-# logger = logging.getLogger('app')
-logger = logging.getLogger(__name__)
+logging = logging.getLogger('app')
 
 selected_items = []
 creds = []
+
+
+@login_required
 def index(request):
     return render(request, 'index.html')
 
+
+@login_required
 def home(request):
     return render(request,'home.html')
 
+
+@login_required
 def snapshot_schedule_list(request):
     schedules = SnapshotSchedule.objects.filter(snapshot_taken=False,snapshot_failed=False)
     return render(request, 'snapshot_schedule_list.html', {'schedules': schedules})
 
+
+@login_required
 def past_snapshots(request):
     schedules = SnapshotSchedule.objects.filter(snapshot_taken=True)
     return render(request, 'past_snapshots.html', {'schedules': schedules})
 
+
+@login_required
 def delete_snapshot_schedule(request, schedule_id):
     schedule = get_object_or_404(SnapshotSchedule, pk=schedule_id)
     logging.info("Snapshot schedule deleted: %s", schedule.vm_name)
@@ -41,7 +62,7 @@ def delete_snapshot_schedule(request, schedule_id):
     #schedule.delete()
     return redirect('snapshot_schedule_list')
 
-
+@login_required
 def delete_past_schedule(request, schedule_id):
     schedule = get_object_or_404(SnapshotSchedule, pk=schedule_id)
     
@@ -49,12 +70,20 @@ def delete_past_schedule(request, schedule_id):
     schedule.delete()
     return redirect('past_snapshots')
 
+@login_required
 def pe_creds(request):
+   # is_authenticated = request.user.is_authenticated
+    
+    # Print or log the authentication status
+    #print(f"User is authenticated: {is_authenticated}")
+    logging.info("PE list displayed")
     j_file = "pe_list_generated.json"
     with open(j_file, 'r') as file:
         data = json.load(file)
     return render(request, 'pe.html', {'data': data})
 
+
+@login_required
 def process_form(request):
     if request.method == 'POST':
         field1 = request.POST.get('field1')
@@ -70,7 +99,7 @@ def process_form(request):
         return redirect('pe_creds')  # Redirect to the 'pe_creds' URL
     return render(request, 'index.html')  # Render the form page for GET requ
 
-
+@login_required
 def process_pe(request):
     if request.method == 'POST':
         selected_pes = request.POST.getlist('selected_items')
@@ -96,14 +125,14 @@ def process_pe(request):
     else:
         return render(request, 'error_page.html')
 
-
+@login_required
 def display_vms(request):
     with open("vms_from_pe.json", 'r') as file:
         data = json.load(file)
     #print(data)
     return render(request,'display_vms.html',{'data':data})
 
-
+@login_required
 def submit_vms(request):
     if request.method == 'POST':
         selected_items = request.POST.getlist('selected_items')
@@ -121,29 +150,10 @@ def submit_vms(request):
     else:
         return render(request, 'error_page.html')
     
-
-def save_ss(request):
-    if request.method == 'POST':
-        selected_vms = request.POST.getlist('selected_vms')
-        for vm_data in selected_vms:
-            vm_name, vm_uuid, cluster_name, cluster_ip = vm_data.split('|')
-            snapshot_date = request.POST.get(f'snapshot_date_{selected_vms.index(vm_data) + 1}')
-            snapshot_time = request.POST.get(f'snapshot_time_{selected_vms.index(vm_data) + 1}')
-            snapshot_schedule = SnapshotSchedule.objects.create(
-                vm_name=vm_name,
-                vm_uuid=vm_uuid,
-                snapshot_time=snapshot_time,
-                snapshot_date=snapshot_date,
-                cluster_ip=cluster_ip,
-                cluster_name=cluster_name
-            )
-            # You can perform additional operations with the saved snapshot_schedule object if needed
-        return redirect('snapshot_schedule_list')  # Redirect to a success page after saving
-    else:
-        return redirect('error_page')  # Redirect to an error page if the request method is not POST
-
   # Redirect to an error page if the request method is not POST
 
+  # Redirect to an error page if the request method is not POST
+@login_required
 def save_ss(request):
     if request.method == 'POST':
         selected_vms = request.POST.getlist('selected_vms')
@@ -167,7 +177,8 @@ def save_ss(request):
             # Store the task ID associated with the scheduled task
             #snapshot_schedule.task_id = schedule_snapshot_task(snapshot_schedule)
             snapshot_schedule.save()
-            print("VM: ", vm_name)
+            #print("VM: ", vm_name)
+            #print("Snapshot schedule created for VM: ", vm_name)
             logging.info("Snapshot schedule created for VM: %s", vm_name)
         return redirect('snapshot_schedule_list')  # Redirect to a success page after saving
     else:
@@ -184,7 +195,7 @@ def format_datetime(dt):
     formatted_datetime = f"{formatted_date}, {formatted_time}"
     return formatted_datetime
 
-
+@login_required
 def failed_snapshots(request):
     schedules = SnapshotSchedule.objects.filter(snapshot_taken=False, snapshot_failed=True)
     return render(request, 'failed_snapshots.html', {'schedules': schedules}) 
@@ -264,3 +275,37 @@ def check_ss():
         else:
             logging.info("\tTime not matched for snapshot schedule: %s", snapshot_schedule.snapshot_name)
             #print(current_datetime, snapshot_datetime)
+
+
+
+def custom_login(request):
+    if request.method == 'POST':
+        form = AuthenticationForm(request, data=request.POST)
+        if form.is_valid():
+            #print("form valid")
+            user = form.get_user()
+            auth_login(request, user)
+            print("User logged In")
+            return redirect('home')  # Redirect to a desired page
+        else:
+            #print("form invalid")
+            print(form.errors)
+            messages.error(request, 'Invalid username or password !')
+    else:
+        form = AuthenticationForm()
+
+    return render(request, 'login.html', {'form': form})
+
+
+def custom_logout(request):
+    # Log out the user
+    auth_logout(request)
+    
+    # Optionally, add a message indicating successful logout
+    #messages.success(request, 'You have been logged out successfully.')
+    
+    # Clear the session data (optional, `auth_logout` already handles this)
+    request.session.flush()
+    print("User logged out")
+    # Redirect to the login page or home page
+    return redirect('custom_login')  # Adjust the URL 

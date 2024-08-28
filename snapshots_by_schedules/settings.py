@@ -176,6 +176,7 @@ TIME_ZONE = 'Asia/Kolkata'
 USE_I18N = True
 
 USE_TZ = True
+LOGIN_URL = 'custom_login'  # This should match the name used in your URL patterns
 
 
 # Static files (CSS, JavaScript, Images)

@@ -15,5 +15,7 @@ urlpatterns = [
     path('past_snapshots/', views.past_snapshots, name='past_snapshots'),
     path('past_snapshots/<int:schedule_id>/delete/', views.delete_past_schedule, name='delete_past_schedule'),
     path('failed_snapshots/', views.failed_snapshots, name='failed_snapshots'),
+    path('login/', views.custom_login, name='custom_login'),
+    path('logout/', views.custom_logout, name='custom_logout'),
 
 ]

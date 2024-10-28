@@ -11,7 +11,7 @@ smtp_port = 25
 sender_email = "script_ss@nutanix.com"
 recipient_emails = ["rushabh.jain@nutanix.com"]
 
-def send_email(vm_name, cluster_name, ss_name, message_info):
+def send_email(vm_name, cluster_name, ss_name, taken_by, message_info):
     """
     Sends an email notification about snapshot execution status.
 
@@ -43,6 +43,10 @@ def send_email(vm_name, cluster_name, ss_name, message_info):
                 <td>Cluster Name:</td>
                 <td>{cluster_name}</td>
               </tr>
+              <tr>
+                <td>Snapshot Task Executed By:</td>
+                <td>{taken_by}</td>
+              </tr>
             </table>
             <br>
           </body>
@@ -66,6 +70,10 @@ def send_email(vm_name, cluster_name, ss_name, message_info):
               <tr>
                 <td>Cluster Name:</td>
                 <td>{cluster_name}</td>
+              </tr>
+              <tr>
+                <td>Snapshot Task Initiated By:</td>
+                <td>{taken_by}</td>
               </tr>
             </table>
             <br>

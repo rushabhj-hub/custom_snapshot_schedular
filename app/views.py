@@ -157,6 +157,7 @@ def submit_vms(request):
 def save_ss(request):
     if request.method == 'POST':
         selected_vms = request.POST.getlist('selected_vms')
+        email = request.POST.get('email')
         for vm_data in selected_vms:
             vm_name, vm_uuid, cluster_name, cluster_ip = vm_data.split('|')
             snapshot_date = request.POST.get(f'snapshot_date_{selected_vms.index(vm_data) + 1}')
@@ -172,7 +173,8 @@ def save_ss(request):
                 cluster_ip=cluster_ip,
                 cluster_name=cluster_name,
                 task_id = None,
-                snapshot_name = snapshot_name
+                snapshot_name = snapshot_name,
+                snapshot_taken_by = email
             )
             # Store the task ID associated with the scheduled task
             #snapshot_schedule.task_id = schedule_snapshot_task(snapshot_schedule)
@@ -251,7 +253,7 @@ def check_ss():
 
             if res is None:
 
-                # If snapshot failed, reschedule for one hour later
+                #
                # new_snapshot_datetime = snapshot_datetime + timedelta(hours=1)
                # snapshot_schedule.snapshot_date = new_snapshot_datetime.date()
                # snapshot_schedule.snapshot_time = new_snapshot_datetime.time()
@@ -259,7 +261,7 @@ def check_ss():
                 snapshot_schedule.save()
 
                 # Send failure email notification
-                send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name, message_info="failed")
+                send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name, snapshot_schedule.snapshot_taken_by,message_info="failed",)
                 logging.info("\tSnapshot failed!!")
             else:
                 # If snapshot succeeded, update the schedule
@@ -270,7 +272,7 @@ def check_ss():
                 snapshot_schedule.save()
 
                 # Send success email notification
-                send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name, message_info="success")
+                send_email(snapshot_schedule.vm_name, snapshot_schedule.cluster_name, snapshot_schedule.snapshot_name,snapshot_schedule.snapshot_taken_by, message_info="success")
                 logging.info("\tSnapshot success!")
         else:
             logging.info("\tTime not matched for snapshot schedule: %s", snapshot_schedule.snapshot_name)

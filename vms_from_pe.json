@@ -1,219 +1,23 @@
 [
     {
-        "vm_name": "NTNX-New-fs-1",
-        "uuid": "983173c6-592d-44c3-89b4-7fef95e78ecd",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
+        "vm_name": "MOVE-VM-0",
+        "uuid": "84585905-ee33-408d-b24a-8b14d8a0ca71",
+        "cip": "10.161.21.88",
+        "cluster_name": "fallon04-2",
         "index": 1
     },
     {
-        "vm_name": "NTNX-New-fs-2",
-        "uuid": "1d1a75c7-1844-4453-9764-d05899fa637c",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
+        "vm_name": "Nginx--UseCase-1-Nginx_Server_Deploy",
+        "uuid": "a9fc2357-d6a6-4fa9-8630-0d86f450e904",
+        "cip": "10.161.21.88",
+        "cluster_name": "fallon04-2",
         "index": 2
     },
     {
-        "vm_name": "NTNX-New-fs-3",
-        "uuid": "c4dd7e0a-a9cf-4826-a29e-baf0006998e4",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
+        "vm_name": "RXAutomationPC",
+        "uuid": "ceb753e8-066b-49e5-815e-6cff614e04d6",
+        "cip": "10.161.21.88",
+        "cluster_name": "fallon04-2",
         "index": 3
-    },
-    {
-        "vm_name": "NTNX-Ratan-Files-1",
-        "uuid": "2880aef1-1978-4444-89be-9531903ef6f0",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 4
-    },
-    {
-        "vm_name": "NTNX-Ratan-Files-2",
-        "uuid": "458d0189-d298-45c3-a672-7cc9e46c76fe",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 5
-    },
-    {
-        "vm_name": "NTNX-Ratan-Files-3",
-        "uuid": "335c6fe4-0a67-4d22-a7fb-e6090871ad86",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 6
-    },
-    {
-        "vm_name": "PCVM",
-        "uuid": "0328eaa8-f0c3-43c7-bb65-f13a9f1be226",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 7
-    },
-    {
-        "vm_name": "Ratan-AD",
-        "uuid": "81ccf10e-f87b-4649-bef8-86fd213b437a",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 8
-    },
-    {
-        "vm_name": "auto_DND_calm_policy_engine_e9b12028-8b37-40de-9b28-f80d63d602db",
-        "uuid": "32abc10f-bd59-4fcb-919a-bace1c9e7890",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 9
-    },
-    {
-        "vm_name": "k8s-md-0-r9dd4-q6r4v-527vg",
-        "uuid": "c6139572-078b-4636-b291-8ae0b8a48559",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 10
-    },
-    {
-        "vm_name": "k8s-md-0-r9dd4-q6r4v-7wrpc",
-        "uuid": "876ce5b8-eab6-47c2-bab8-176d79900ca1",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 11
-    },
-    {
-        "vm_name": "k8s-md-0-r9dd4-q6r4v-w454f",
-        "uuid": "f7d67fae-7d30-49f6-a87e-959751bf470d",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 12
-    },
-    {
-        "vm_name": "k8s-md-0-r9dd4-q6r4v-zlgqq",
-        "uuid": "9fa983c1-776a-4ec9-8146-927ed1635ad1",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 13
-    },
-    {
-        "vm_name": "k8s-wkbd8-7clgj",
-        "uuid": "00360e12-f841-4f04-838e-28b07e780d2e",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 14
-    },
-    {
-        "vm_name": "k8s-wkbd8-jtb95",
-        "uuid": "b70cb683-0ee4-41f1-a5f7-5d6f6fed8e07",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 15
-    },
-    {
-        "vm_name": "k8s-wkbd8-r48tr",
-        "uuid": "2de3b5f6-acaf-472f-a14d-11ed15e0ace5",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 16
-    },
-    {
-        "vm_name": "nkp-AD",
-        "uuid": "e894cc19-a202-4bd1-97ce-a8ba773d008c",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 17
-    },
-    {
-        "vm_name": "tester",
-        "uuid": "32ab7d10-092f-4291-a8d4-207b904efff6",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 18
-    },
-    {
-        "vm_name": "testerr",
-        "uuid": "ffdc0f08-71d1-49cd-aac7-90afa48cad0a",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 19
-    },
-    {
-        "vm_name": "ubuntu-22-jump",
-        "uuid": "9663b932-ae63-486a-a1d4-c6e876f29d8c",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 20
-    },
-    {
-        "vm_name": "ubuntu-new",
-        "uuid": "f7396040-94de-47ad-8de8-e9f7033e0363",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 21
-    },
-    {
-        "vm_name": "ved_cent",
-        "uuid": "f54d5300-6cff-4675-8764-3630f6be8903",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 22
-    },
-    {
-        "vm_name": "ved_cent-1",
-        "uuid": "f1c8119a-49d4-414f-9e2c-00253bca8815",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 23
-    },
-    {
-        "vm_name": "ved_cent-2",
-        "uuid": "d00a2343-b0fe-46c4-b15f-7981618a8581",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 24
-    },
-    {
-        "vm_name": "zeus-7qljk-27vhw",
-        "uuid": "704f719b-6415-46f5-8166-3a860287355f",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 25
-    },
-    {
-        "vm_name": "zeus-7qljk-bh2jp",
-        "uuid": "840ddb9e-8097-414b-8a27-d73c3fa6a1da",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 26
-    },
-    {
-        "vm_name": "zeus-7qljk-gf6hp",
-        "uuid": "86997ab3-305b-40ea-bd77-14c60295abc1",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 27
-    },
-    {
-        "vm_name": "zeus-md-0-dnncl-gz84p-598sc",
-        "uuid": "c635cdd5-4e59-47f9-9584-1f466d35a2ec",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 28
-    },
-    {
-        "vm_name": "zeus-md-0-dnncl-gz84p-jd7cw",
-        "uuid": "edddc6f2-670b-478e-88a4-e49c51bd13e8",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 29
-    },
-    {
-        "vm_name": "zeus-md-0-dnncl-gz84p-nxwk9",
-        "uuid": "78a9674f-7f1d-48b0-948f-027374fba388",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 30
-    },
-    {
-        "vm_name": "zeus-md-0-dnncl-gz84p-sb6qn",
-        "uuid": "9ffbea0b-cd95-4af6-96cf-d75a737c99b7",
-        "cip": "10.38.92.37",
-        "cluster_name": "PHX-POC320",
-        "index": 31
     }
 ]

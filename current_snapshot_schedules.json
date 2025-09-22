@@ -1,1 +1,17 @@
-[]
+[
+    {
+        "id": 94,
+        "vm_name": "MOVE-VM-0",
+        "vm_uuid": "84585905-ee33-408d-b24a-8b14d8a0ca71",
+        "snapshot_time": "14:31:00",
+        "snapshot_date": "2025-09-12",
+        "cluster_ip": "10.161.21.88",
+        "cluster_name": "fallon04-2",
+        "task_id": null,
+        "snapshot_taken": false,
+        "snapshot_execution_datetime": "none",
+        "snapshot_name": "lele",
+        "snapshot_failed": false,
+        "snapshot_taken_by": "user1@nutanix.com"
+    }
+]

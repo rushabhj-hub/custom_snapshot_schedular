@@ -2612,3 +2612,1972 @@ django.template.base.VariableDoesNotExist: Failed lookup for key [name] in <URLR
 2024-10-28 11:52:01,195 [INFO] app.apps: Running snapshot check...
 2024-10-28 11:52:01,196 [INFO] app: 	Checking for snapshot schedules
 2024-10-28 11:52:01,201 [INFO] app: 	No snapshot schedules found
+2024-10-28 11:53:01,207 [INFO] app.apps: Running snapshot check...
+2024-10-28 11:53:01,208 [INFO] app: 	Checking for snapshot schedules
+2024-10-28 11:53:01,213 [INFO] app: 	No snapshot schedules found
+2024-10-28 11:53:01,602 [INFO] app: Prism element data fetched from PC and saved in pe_list_generated.json.
+2024-10-28 11:53:01,656 [INFO] app: Creds saved in creds.json
+2024-10-28 11:53:01,657 [INFO] django.server: "POST /process_form/ HTTP/1.1" 302 0
+2024-10-28 11:53:01,669 [INFO] app: PE list displayed
+2024-10-28 11:53:01,670 [INFO] django.server: "GET /pe_creds/ HTTP/1.1" 200 4397
+2024-10-28 11:53:06,712 [INFO] app: 31: VMs fetched from PE: 10.38.92.37
+2024-10-28 11:53:06,715 [INFO] django.server: "POST /process_pe/ HTTP/1.1" 302 0
+2024-10-28 11:53:06,732 [INFO] django.server: "GET /display_vms/ HTTP/1.1" 200 28168
+2024-10-28 11:53:12,541 [INFO] django.server: "POST /submit_vms/ HTTP/1.1" 200 4219
+2024-10-28 11:53:23,135 [INFO] app: Snapshot schedule created for VM: k8s-wkbd8-jtb95
+2024-10-28 11:53:23,136 [INFO] django.server: "POST /save_ss/ HTTP/1.1" 302 0
+2024-10-28 11:53:23,144 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3952
+2024-10-28 11:54:01,218 [INFO] app.apps: Running snapshot check...
+2024-10-28 11:54:01,218 [INFO] app: 	Checking for snapshot schedules
+2024-10-28 11:54:01,256 [INFO] app: 	Time matched for snapshot schedule: e2r2
+2024-10-28 11:54:01,256 [INFO] app: 	Attempting to Take Snapshot 
+2024-10-28 11:54:05,373 [INFO] app: Email sent to rushabh.jain@nutanix.com
+2024-10-28 11:54:05,658 [INFO] app: 	Snapshot success!
+2025-09-05 14:18:18,231 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-05 14:18:18,759 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:18:18,759 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:18:18,762 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:18:32,052 [INFO] django.server: "GET / HTTP/1.1" 302 0
+2025-09-05 14:18:32,064 [INFO] django.server: "GET /login/?next=/ HTTP/1.1" 200 3483
+2025-09-05 14:18:32,201 [INFO] django.server: "GET /static/bootstrap-4.0.0-dist/css/bootstrap.min.css HTTP/1.1" 200 144877
+2025-09-05 14:18:32,238 [INFO] django.server: "GET /static/images/ntnx.svg HTTP/1.1" 200 3255
+2025-09-05 14:18:32,238 [INFO] django.server: "GET /static/bootstrap-4.0.0-dist/js/bootstrap.min.js HTTP/1.1" 200 48944
+2025-09-05 14:18:32,581 [WARNING] django.request: Not Found: /favicon.ico
+2025-09-05 14:18:32,581 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 4881
+2025-09-05 14:19:05,828 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:19:14,523 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:19:18,767 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:19:18,768 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:19:18,775 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:20:18,781 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:20:18,783 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:20:18,801 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:21:22,723 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:21:22,723 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:21:22,726 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:21:22,813 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-05 14:21:29,160 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:21:42,713 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:22:22,157 [INFO] django.utils.autoreload: /Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/views.py changed, reloading.
+2025-09-05 14:22:22,703 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-05 14:22:22,728 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:22:22,729 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:22:22,732 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:22:25,026 [INFO] django.utils.autoreload: /Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/views.py changed, reloading.
+2025-09-05 14:22:25,441 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-05 14:22:27,523 [INFO] django.utils.autoreload: /Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/views.py changed, reloading.
+2025-09-05 14:22:27,881 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-05 14:23:22,739 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:23:22,742 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:23:22,747 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:24:22,750 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:24:22,752 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:24:22,756 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:24:39,531 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:24:50,187 [INFO] django.server: "POST /login/ HTTP/1.1" 200 3611
+2025-09-05 14:25:22,764 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:25:22,768 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:25:22,777 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:26:22,783 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:26:22,785 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:26:22,789 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:26:51,296 [INFO] django.server: "GET /admin/ HTTP/1.1" 302 0
+2025-09-05 14:26:51,325 [INFO] django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4162
+2025-09-05 14:26:51,402 [INFO] django.server: "GET /static/admin/css/base.css HTTP/1.1" 200 21544
+2025-09-05 14:26:51,412 [INFO] django.server: "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2682
+2025-09-05 14:26:51,413 [INFO] django.server: "GET /static/admin/css/login.css HTTP/1.1" 200 958
+2025-09-05 14:26:51,414 [INFO] django.server: "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+2025-09-05 14:26:51,415 [INFO] django.server: "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+2025-09-05 14:26:51,415 [INFO] django.server: "GET /static/admin/css/responsive.css HTTP/1.1" 200 17905
+2025-09-05 14:26:51,452 [INFO] django.server: "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+2025-09-05 14:26:55,452 [INFO] django.server: "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+2025-09-05 14:26:55,467 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 8938
+2025-09-05 14:26:55,512 [INFO] django.server: "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+2025-09-05 14:26:55,558 [INFO] django.server: "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+2025-09-05 14:26:55,559 [INFO] django.server: "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+2025-09-05 14:27:02,686 [INFO] django.server: "GET /admin/app/snapshotschedule/ HTTP/1.1" 200 10732
+2025-09-05 14:27:02,727 [INFO] django.server: "GET /static/admin/css/changelists.css HTTP/1.1" 200 6811
+2025-09-05 14:27:02,728 [INFO] django.server: "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+2025-09-05 14:27:02,733 [INFO] django.server: "GET /static/admin/js/actions.js HTTP/1.1" 200 8067
+2025-09-05 14:27:02,735 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-09-05 14:27:02,736 [INFO] django.server: "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9042
+2025-09-05 14:27:02,739 [INFO] django.server: "GET /static/admin/js/jquery.init.js HTTP/1.1" 304 0
+2025-09-05 14:27:02,740 [INFO] django.server: "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+2025-09-05 14:27:02,744 [INFO] django.server: "GET /static/admin/js/prepopulate.js HTTP/1.1" 304 0
+2025-09-05 14:27:02,746 [INFO] django.server: "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+2025-09-05 14:27:02,746 [INFO] django.server: "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+2025-09-05 14:27:02,752 [INFO] django.server: "GET /static/admin/js/filters.js HTTP/1.1" 304 0
+2025-09-05 14:27:02,806 [INFO] django.server: "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 304 0
+2025-09-05 14:27:04,492 [INFO] django.server: "GET /admin/app/snapshotschedule/93/change/ HTTP/1.1" 200 15961
+2025-09-05 14:27:04,516 [INFO] django.server: "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+2025-09-05 14:27:04,517 [INFO] django.server: "GET /static/admin/css/forms.css HTTP/1.1" 200 9090
+2025-09-05 14:27:04,520 [INFO] django.server: "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 304 0
+2025-09-05 14:27:04,521 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-09-05 14:27:04,522 [INFO] django.server: "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+2025-09-05 14:27:04,523 [INFO] django.server: "GET /static/admin/css/widgets.css HTTP/1.1" 200 11800
+2025-09-05 14:27:04,525 [INFO] django.server: "GET /static/admin/js/change_form.js HTTP/1.1" 304 0
+2025-09-05 14:27:04,562 [INFO] django.server: "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 304 0
+2025-09-05 14:27:04,564 [INFO] django.server: "GET /static/admin/img/icon-clock.svg HTTP/1.1" 304 0
+2025-09-05 14:27:11,716 [INFO] django.server: "GET /admin/app/snapshotschedule/ HTTP/1.1" 200 10732
+2025-09-05 14:27:13,726 [INFO] django.server: "GET /admin/app/snapshotschedule/ HTTP/1.1" 200 10732
+2025-09-05 14:27:13,746 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-09-05 14:27:15,909 [INFO] django.server: "GET /admin/app/snapshotschedule/93/change/ HTTP/1.1" 200 15961
+2025-09-05 14:27:15,931 [INFO] django.server: "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+2025-09-05 14:27:22,795 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:27:22,799 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:27:22,803 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:27:44,728 [INFO] django.server: "GET /admin/app/snapshotschedule/ HTTP/1.1" 200 10732
+2025-09-05 14:27:45,358 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 8938
+2025-09-05 14:27:45,958 [INFO] django.server: "GET /admin/login/?next=/admin/ HTTP/1.1" 302 0
+2025-09-05 14:27:45,969 [INFO] django.server: "GET /admin/ HTTP/1.1" 200 8938
+2025-09-05 14:27:56,163 [INFO] django.server: "GET /login HTTP/1.1" 301 0
+2025-09-05 14:27:56,168 [INFO] django.server: "GET /login/ HTTP/1.1" 200 3483
+2025-09-05 14:28:01,656 [INFO] django.server: "POST /login/ HTTP/1.1" 302 0
+2025-09-05 14:28:01,666 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-05 14:28:12,330 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3031
+2025-09-05 14:28:16,379 [INFO] django.server: "GET /pc/ HTTP/1.1" 200 4459
+2025-09-05 14:28:22,813 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:28:22,814 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:28:22,841 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:29:12,878 [INFO] app: Prism element data fetched from PC and saved in pe_list_generated.json.
+2025-09-05 14:29:13,002 [INFO] app: Creds saved in creds.json
+2025-09-05 14:29:13,003 [INFO] django.server: "POST /process_form/ HTTP/1.1" 302 0
+2025-09-05 14:29:13,011 [INFO] app: PE list displayed
+2025-09-05 14:29:13,012 [INFO] django.server: "GET /pe_creds/ HTTP/1.1" 200 4399
+2025-09-05 14:29:21,414 [INFO] app: 3: VMs fetched from PE: 10.161.21.88
+2025-09-05 14:29:21,417 [INFO] django.server: "POST /process_pe/ HTTP/1.1" 302 0
+2025-09-05 14:29:21,430 [INFO] django.server: "GET /display_vms/ HTTP/1.1" 200 6410
+2025-09-05 14:29:22,845 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:29:22,846 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:29:22,849 [INFO] app: 	No snapshot schedules found
+2025-09-05 14:29:31,259 [INFO] django.server: "POST /submit_vms/ HTTP/1.1" 200 4209
+2025-09-05 14:29:50,269 [INFO] app: Snapshot schedule created for VM: MOVE-VM-0
+2025-09-05 14:29:50,270 [INFO] django.server: "POST /save_ss/ HTTP/1.1" 302 0
+2025-09-05 14:29:50,278 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3947
+2025-09-05 14:29:52,882 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-05 14:29:54,465 [INFO] django.server: "GET /failed_snapshots/ HTTP/1.1" 200 3926
+2025-09-05 14:29:59,767 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-05 14:30:00,760 [INFO] django.server: "GET /past_snapshots/ HTTP/1.1" 200 9300
+2025-09-05 14:30:04,971 [INFO] app: Snapshot schedule deleted : k8s-wkbd8-jtb95
+2025-09-05 14:30:04,972 [INFO] django.server: "POST /past_snapshots/93/delete/ HTTP/1.1" 302 0
+2025-09-05 14:30:04,978 [INFO] django.server: "GET /past_snapshots/ HTTP/1.1" 200 8269
+2025-09-05 14:30:09,047 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-05 14:30:10,052 [INFO] django.server: "GET /pc/ HTTP/1.1" 200 4459
+2025-09-05 14:30:11,724 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-05 14:30:13,117 [INFO] django.server: "GET /logout/ HTTP/1.1" 302 0
+2025-09-05 14:30:13,121 [INFO] django.server: "GET /login/ HTTP/1.1" 200 3483
+2025-09-05 14:30:22,858 [INFO] app.apps: Running snapshot check...
+2025-09-05 14:30:22,860 [INFO] app: 	Checking for snapshot schedules
+2025-09-05 14:30:22,922 [INFO] app: 	Time not matched for snapshot schedule: lele
+2025-09-22 22:27:00,391 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-09-22 22:27:01,904 [INFO] app.apps: Running snapshot check...
+2025-09-22 22:27:01,904 [INFO] app: 	Checking for snapshot schedules
+2025-09-22 22:27:01,949 [INFO] app: 	Time matched for snapshot schedule: lele
+2025-09-22 22:27:01,950 [INFO] app: 	Attempting to Take Snapshot 
+2025-09-22 22:27:27,165 [INFO] app.apps: Running snapshot check...
+2025-09-22 22:27:27,165 [INFO] app: 	Checking for snapshot schedules
+[2025-09-22 22:27:27,193: INFO/MainProcess] beat: Starting...
+[2025-09-22 22:27:27,599: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+2025-09-22 22:27:27,616 [INFO] app: 	Time matched for snapshot schedule: lele
+[2025-09-22 22:27:27,616: INFO/MainProcess] 	Time matched for snapshot schedule: lele
+2025-09-22 22:27:27,616 [INFO] app: 	Attempting to Take Snapshot 
+[2025-09-22 22:27:27,616: INFO/MainProcess] 	Attempting to Take Snapshot 
+2025-09-22 22:27:38,254 [INFO] app.apps: Running snapshot check...
+2025-09-22 22:27:38,254 [INFO] app: 	Checking for snapshot schedules
+2025-09-22 22:27:38,317 [INFO] app: 	Time matched for snapshot schedule: lele
+[2025-09-22 22:27:38,317: INFO/MainProcess] 	Time matched for snapshot schedule: lele
+2025-09-22 22:27:38,318 [INFO] app: 	Attempting to Take Snapshot 
+[2025-09-22 22:27:38,318: INFO/MainProcess] 	Attempting to Take Snapshot 
+[2025-09-22 22:27:39,004: WARNING/MainProcess] /Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-09-22 22:27:39,015: INFO/MainProcess] Connected to redis://localhost:6379/0
+[2025-09-22 22:27:39,015: WARNING/MainProcess] /Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2025-09-22 22:27:39,016: INFO/MainProcess] mingle: searching for neighbors
+[2025-09-22 22:27:40,029: INFO/MainProcess] mingle: all alone
+[2025-09-22 22:27:40,045: INFO/MainProcess] celery@D4X40T6H9Y ready.
+[2025-09-22 22:27:40,047: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': 'e5a6e951-a642-405c-9f82-44b83e5651ea', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'e5a6e951-a642-405c-9f82-44b83e5651ea', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+2025-09-22 22:27:49,211 [INFO] django.server: "GET / HTTP/1.1" 302 0
+2025-09-22 22:27:49,224 [INFO] django.server: "GET /login/?next=/ HTTP/1.1" 200 3483
+2025-09-22 22:27:49,524 [WARNING] django.request: Not Found: /favicon.ico
+2025-09-22 22:27:49,531 [WARNING] django.server: "GET /favicon.ico HTTP/1.1" 404 4881
+[2025-09-22 22:28:00,005: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:28:00,013: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '611339a7-12e0-4e62-a2c7-3e7f9d589660', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '611339a7-12e0-4e62-a2c7-3e7f9d589660', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:28:42,659: WARNING/MainProcess] Exception in thread 
+[2025-09-22 22:28:42,661: WARNING/MainProcess] Thread-1 (your_infinite_loop)
+[2025-09-22 22:28:42,661: WARNING/MainProcess] :
+[2025-09-22 22:28:42,662: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:42,662: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 198, in _new_conn
+[2025-09-22 22:28:42,663: WARNING/MainProcess]     
+[2025-09-22 22:28:42,663: WARNING/MainProcess] sock = connection.create_connection(
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess]  
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,663: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,664: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+[2025-09-22 22:28:42,665: WARNING/MainProcess]     
+[2025-09-22 22:28:42,665: WARNING/MainProcess] raise err
+[2025-09-22 22:28:42,665: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+[2025-09-22 22:28:42,665: WARNING/MainProcess]     
+[2025-09-22 22:28:42,665: WARNING/MainProcess] sock.connect(sa)
+[2025-09-22 22:28:42,665: WARNING/MainProcess] TimeoutError
+[2025-09-22 22:28:42,665: WARNING/MainProcess] : 
+[2025-09-22 22:28:42,665: WARNING/MainProcess] [Errno 60] Operation timed out
+[2025-09-22 22:28:42,665: WARNING/MainProcess] The above exception was the direct cause of the following exception:
+[2025-09-22 22:28:42,665: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:42,665: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+[2025-09-22 22:28:42,666: WARNING/MainProcess]     
+[2025-09-22 22:28:42,666: WARNING/MainProcess] response = self._make_request(
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,666: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess]  
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,667: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 491, in _make_request
+[2025-09-22 22:28:42,668: WARNING/MainProcess]     
+[2025-09-22 22:28:42,668: WARNING/MainProcess] raise new_e
+[2025-09-22 22:28:42,668: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 467, in _make_request
+[2025-09-22 22:28:42,668: WARNING/MainProcess]     
+[2025-09-22 22:28:42,668: WARNING/MainProcess] self._validate_conn(conn)
+[2025-09-22 22:28:42,668: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1099, in _validate_conn
+[2025-09-22 22:28:42,668: WARNING/MainProcess]     
+[2025-09-22 22:28:42,668: WARNING/MainProcess] conn.connect()
+[2025-09-22 22:28:42,668: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 616, in connect
+[2025-09-22 22:28:42,669: WARNING/MainProcess]     
+[2025-09-22 22:28:42,669: WARNING/MainProcess] self.sock = sock = self._new_conn()
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,669: WARNING/MainProcess]  
+[2025-09-22 22:28:42,670: WARNING/MainProcess]  
+[2025-09-22 22:28:42,670: WARNING/MainProcess]  
+[2025-09-22 22:28:42,670: WARNING/MainProcess]  
+[2025-09-22 22:28:42,670: WARNING/MainProcess]  
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,670: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 207, in _new_conn
+[2025-09-22 22:28:42,670: WARNING/MainProcess]     
+[2025-09-22 22:28:42,670: WARNING/MainProcess] raise ConnectTimeoutError(
+[2025-09-22 22:28:42,670: WARNING/MainProcess] urllib3.exceptions
+[2025-09-22 22:28:42,670: WARNING/MainProcess] .
+[2025-09-22 22:28:42,670: WARNING/MainProcess] ConnectTimeoutError
+[2025-09-22 22:28:42,670: WARNING/MainProcess] : 
+[2025-09-22 22:28:42,670: WARNING/MainProcess] (<urllib3.connection.HTTPSConnection object at 0x1069fb3b0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)')
+[2025-09-22 22:28:42,670: WARNING/MainProcess] The above exception was the direct cause of the following exception:
+[2025-09-22 22:28:42,670: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:42,671: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/adapters.py", line 486, in send
+[2025-09-22 22:28:42,671: WARNING/MainProcess]     
+[2025-09-22 22:28:42,671: WARNING/MainProcess] resp = conn.urlopen(
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess]  
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,671: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+[2025-09-22 22:28:42,672: WARNING/MainProcess]     
+[2025-09-22 22:28:42,672: WARNING/MainProcess] retries = retries.increment(
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess]  
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,672: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,673: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 515, in increment
+[2025-09-22 22:28:42,673: WARNING/MainProcess]     
+[2025-09-22 22:28:42,673: WARNING/MainProcess] raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2025-09-22 22:28:42,673: WARNING/MainProcess]  
+[2025-09-22 22:28:42,673: WARNING/MainProcess]  
+[2025-09-22 22:28:42,674: WARNING/MainProcess]  
+[2025-09-22 22:28:42,674: WARNING/MainProcess]  
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,674: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,675: WARNING/MainProcess] urllib3.exceptions
+[2025-09-22 22:28:42,675: WARNING/MainProcess] .
+[2025-09-22 22:28:42,675: WARNING/MainProcess] MaxRetryError
+[2025-09-22 22:28:42,675: WARNING/MainProcess] : 
+[2025-09-22 22:28:42,675: WARNING/MainProcess] HTTPSConnectionPool(host='10.161.21.88', port=9440): Max retries exceeded with url: /PrismGateway/services/rest/v2.0/snapshots/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1069fb3b0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)'))
+[2025-09-22 22:28:42,675: WARNING/MainProcess] During handling of the above exception, another exception occurred:
+[2025-09-22 22:28:42,675: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:42,675: WARNING/MainProcess]   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 1052, in _bootstrap_inner
+[2025-09-22 22:28:42,676: WARNING/MainProcess]     
+[2025-09-22 22:28:42,676: WARNING/MainProcess] self.run()
+[2025-09-22 22:28:42,676: WARNING/MainProcess]   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 989, in run
+[2025-09-22 22:28:42,676: WARNING/MainProcess]     
+[2025-09-22 22:28:42,676: WARNING/MainProcess] self._target(*self._args, **self._kwargs)
+[2025-09-22 22:28:42,676: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/apps.py", line 33, in your_infinite_loop
+[2025-09-22 22:28:42,677: WARNING/MainProcess]     
+[2025-09-22 22:28:42,677: WARNING/MainProcess] check_ss()
+[2025-09-22 22:28:42,677: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/views.py", line 252, in check_ss
+[2025-09-22 22:28:42,677: WARNING/MainProcess]     
+[2025-09-22 22:28:42,677: WARNING/MainProcess] res = take_snapshot(snapshot_schedule.vm_uuid, snapshot_schedule.cluster_ip, snapshot_schedule.snapshot_name)
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess]  
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,677: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,678: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,679: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,680: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/tasks.py", line 51, in take_snapshot
+[2025-09-22 22:28:42,680: WARNING/MainProcess]     
+[2025-09-22 22:28:42,680: WARNING/MainProcess] response = requests.post(endpoint, auth=(user, passw), headers=headers, verify=False, data=json.dumps(body))
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,680: WARNING/MainProcess]  
+[2025-09-22 22:28:42,681: WARNING/MainProcess]  
+[2025-09-22 22:28:42,681: WARNING/MainProcess]  
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,681: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,682: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/api.py", line 115, in post
+[2025-09-22 22:28:42,683: WARNING/MainProcess]     
+[2025-09-22 22:28:42,683: WARNING/MainProcess] return request("post", url, data=data, json=json, **kwargs)
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess]  
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,683: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,684: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+[2025-09-22 22:28:42,685: WARNING/MainProcess]     
+[2025-09-22 22:28:42,685: WARNING/MainProcess] return session.request(method=method, url=url, **kwargs)
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess]  
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,685: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,686: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+[2025-09-22 22:28:42,686: WARNING/MainProcess]     
+[2025-09-22 22:28:42,686: WARNING/MainProcess] resp = self.send(prep, **send_kwargs)
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,686: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,687: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+[2025-09-22 22:28:42,687: WARNING/MainProcess]     
+[2025-09-22 22:28:42,687: WARNING/MainProcess] r = adapter.send(request, **kwargs)
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess]  
+[2025-09-22 22:28:42,687: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ^
+[2025-09-22 22:28:42,688: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/adapters.py", line 507, in send
+[2025-09-22 22:28:42,688: WARNING/MainProcess]     
+[2025-09-22 22:28:42,688: WARNING/MainProcess] raise ConnectTimeout(e, request=request)
+[2025-09-22 22:28:42,688: WARNING/MainProcess] requests.exceptions
+[2025-09-22 22:28:42,688: WARNING/MainProcess] .
+[2025-09-22 22:28:42,688: WARNING/MainProcess] ConnectTimeout
+[2025-09-22 22:28:42,688: WARNING/MainProcess] : 
+[2025-09-22 22:28:42,688: WARNING/MainProcess] HTTPSConnectionPool(host='10.161.21.88', port=9440): Max retries exceeded with url: /PrismGateway/services/rest/v2.0/snapshots/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x1069fb3b0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)'))
+[2025-09-22 22:28:54,019: WARNING/MainProcess] Exception in thread 
+[2025-09-22 22:28:54,020: WARNING/MainProcess] Thread-1 (your_infinite_loop)
+[2025-09-22 22:28:54,020: WARNING/MainProcess] :
+[2025-09-22 22:28:54,020: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:54,020: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 198, in _new_conn
+[2025-09-22 22:28:54,021: WARNING/MainProcess]     
+[2025-09-22 22:28:54,021: WARNING/MainProcess] sock = connection.create_connection(
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess]  
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,021: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,022: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+[2025-09-22 22:28:54,022: WARNING/MainProcess]     
+[2025-09-22 22:28:54,022: WARNING/MainProcess] raise err
+[2025-09-22 22:28:54,022: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+[2025-09-22 22:28:54,022: WARNING/MainProcess]     
+[2025-09-22 22:28:54,022: WARNING/MainProcess] sock.connect(sa)
+[2025-09-22 22:28:54,023: WARNING/MainProcess] TimeoutError
+[2025-09-22 22:28:54,023: WARNING/MainProcess] : 
+[2025-09-22 22:28:54,023: WARNING/MainProcess] [Errno 60] Operation timed out
+[2025-09-22 22:28:54,023: WARNING/MainProcess] The above exception was the direct cause of the following exception:
+[2025-09-22 22:28:54,023: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:54,023: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+[2025-09-22 22:28:54,023: WARNING/MainProcess]     
+[2025-09-22 22:28:54,023: WARNING/MainProcess] response = self._make_request(
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess]  
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,023: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,024: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,024: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 491, in _make_request
+[2025-09-22 22:28:54,024: WARNING/MainProcess]     
+[2025-09-22 22:28:54,024: WARNING/MainProcess] raise new_e
+[2025-09-22 22:28:54,024: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 467, in _make_request
+[2025-09-22 22:28:54,024: WARNING/MainProcess]     
+[2025-09-22 22:28:54,024: WARNING/MainProcess] self._validate_conn(conn)
+[2025-09-22 22:28:54,025: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1099, in _validate_conn
+[2025-09-22 22:28:54,025: WARNING/MainProcess]     
+[2025-09-22 22:28:54,025: WARNING/MainProcess] conn.connect()
+[2025-09-22 22:28:54,025: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 616, in connect
+[2025-09-22 22:28:54,025: WARNING/MainProcess]     
+[2025-09-22 22:28:54,025: WARNING/MainProcess] self.sock = sock = self._new_conn()
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess]  
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,026: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connection.py", line 207, in _new_conn
+[2025-09-22 22:28:54,027: WARNING/MainProcess]     
+[2025-09-22 22:28:54,027: WARNING/MainProcess] raise ConnectTimeoutError(
+[2025-09-22 22:28:54,027: WARNING/MainProcess] urllib3.exceptions
+[2025-09-22 22:28:54,027: WARNING/MainProcess] .
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ConnectTimeoutError
+[2025-09-22 22:28:54,027: WARNING/MainProcess] : 
+[2025-09-22 22:28:54,027: WARNING/MainProcess] (<urllib3.connection.HTTPSConnection object at 0x10443a5d0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)')
+[2025-09-22 22:28:54,027: WARNING/MainProcess] The above exception was the direct cause of the following exception:
+[2025-09-22 22:28:54,027: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:54,027: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/adapters.py", line 486, in send
+[2025-09-22 22:28:54,027: WARNING/MainProcess]     
+[2025-09-22 22:28:54,027: WARNING/MainProcess] resp = conn.urlopen(
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess]  
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,027: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+[2025-09-22 22:28:54,028: WARNING/MainProcess]     
+[2025-09-22 22:28:54,028: WARNING/MainProcess] retries = retries.increment(
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess]  
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,028: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 515, in increment
+[2025-09-22 22:28:54,028: WARNING/MainProcess]     
+[2025-09-22 22:28:54,028: WARNING/MainProcess] raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+[2025-09-22 22:28:54,029: WARNING/MainProcess]  
+[2025-09-22 22:28:54,029: WARNING/MainProcess]  
+[2025-09-22 22:28:54,029: WARNING/MainProcess]  
+[2025-09-22 22:28:54,029: WARNING/MainProcess]  
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,029: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,030: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,030: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,030: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,030: WARNING/MainProcess] urllib3.exceptions
+[2025-09-22 22:28:54,030: WARNING/MainProcess] .
+[2025-09-22 22:28:54,030: WARNING/MainProcess] MaxRetryError
+[2025-09-22 22:28:54,030: WARNING/MainProcess] : 
+[2025-09-22 22:28:54,030: WARNING/MainProcess] HTTPSConnectionPool(host='10.161.21.88', port=9440): Max retries exceeded with url: /PrismGateway/services/rest/v2.0/snapshots/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10443a5d0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)'))
+[2025-09-22 22:28:54,030: WARNING/MainProcess] During handling of the above exception, another exception occurred:
+[2025-09-22 22:28:54,030: WARNING/MainProcess] Traceback (most recent call last):
+[2025-09-22 22:28:54,030: WARNING/MainProcess]   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 1052, in _bootstrap_inner
+[2025-09-22 22:28:54,030: WARNING/MainProcess]     
+[2025-09-22 22:28:54,030: WARNING/MainProcess] self.run()
+[2025-09-22 22:28:54,030: WARNING/MainProcess]   File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/threading.py", line 989, in run
+[2025-09-22 22:28:54,030: WARNING/MainProcess]     
+[2025-09-22 22:28:54,030: WARNING/MainProcess] self._target(*self._args, **self._kwargs)
+[2025-09-22 22:28:54,030: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/apps.py", line 33, in your_infinite_loop
+[2025-09-22 22:28:54,030: WARNING/MainProcess]     
+[2025-09-22 22:28:54,030: WARNING/MainProcess] check_ss()
+[2025-09-22 22:28:54,030: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/views.py", line 252, in check_ss
+[2025-09-22 22:28:54,031: WARNING/MainProcess]     
+[2025-09-22 22:28:54,031: WARNING/MainProcess] res = take_snapshot(snapshot_schedule.vm_uuid, snapshot_schedule.cluster_ip, snapshot_schedule.snapshot_name)
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess]  
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,031: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,032: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/snapshots_by_schedules/app/tasks.py", line 51, in take_snapshot
+[2025-09-22 22:28:54,033: WARNING/MainProcess]     
+[2025-09-22 22:28:54,033: WARNING/MainProcess] response = requests.post(endpoint, auth=(user, passw), headers=headers, verify=False, data=json.dumps(body))
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess]  
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,033: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,034: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,035: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/api.py", line 115, in post
+[2025-09-22 22:28:54,035: WARNING/MainProcess]     
+[2025-09-22 22:28:54,035: WARNING/MainProcess] return request("post", url, data=data, json=json, **kwargs)
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,035: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess]  
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,036: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+[2025-09-22 22:28:54,037: WARNING/MainProcess]     
+[2025-09-22 22:28:54,037: WARNING/MainProcess] return session.request(method=method, url=url, **kwargs)
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess]  
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,037: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+[2025-09-22 22:28:54,038: WARNING/MainProcess]     
+[2025-09-22 22:28:54,038: WARNING/MainProcess] resp = self.send(prep, **send_kwargs)
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess]  
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,038: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/sessions.py", line 703, in send
+[2025-09-22 22:28:54,039: WARNING/MainProcess]     
+[2025-09-22 22:28:54,039: WARNING/MainProcess] r = adapter.send(request, **kwargs)
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess]  
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess] ^
+[2025-09-22 22:28:54,039: WARNING/MainProcess]   File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/requests/adapters.py", line 507, in send
+[2025-09-22 22:28:54,039: WARNING/MainProcess]     
+[2025-09-22 22:28:54,040: WARNING/MainProcess] raise ConnectTimeout(e, request=request)
+[2025-09-22 22:28:54,040: WARNING/MainProcess] requests.exceptions
+[2025-09-22 22:28:54,040: WARNING/MainProcess] .
+[2025-09-22 22:28:54,040: WARNING/MainProcess] ConnectTimeout
+[2025-09-22 22:28:54,040: WARNING/MainProcess] : 
+[2025-09-22 22:28:54,040: WARNING/MainProcess] HTTPSConnectionPool(host='10.161.21.88', port=9440): Max retries exceeded with url: /PrismGateway/services/rest/v2.0/snapshots/ (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x10443a5d0>, 'Connection to 10.161.21.88 timed out. (connect timeout=None)'))
+[2025-09-22 22:29:00,000: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:29:00,013: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '93132688-cfd2-4d2f-a6ec-c8c600a93dce', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '93132688-cfd2-4d2f-a6ec-c8c600a93dce', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:30:00,000: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:30:00,003: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': 'aa7a6f72-62b7-4b0a-a3c7-763549f5f63a', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'aa7a6f72-62b7-4b0a-a3c7-763549f5f63a', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:31:00,008: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:31:00,019: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': 'ef64a101-efea-4039-b290-0512e75e2992', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'ef64a101-efea-4039-b290-0512e75e2992', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:32:00,020: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:32:00,030: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': 'e7399109-6b6f-44aa-afd2-bfadcf64e476', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'e7399109-6b6f-44aa-afd2-bfadcf64e476', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:33:00,000: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:33:00,004: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '6adc793c-f5cc-4e4b-b2bd-906ae1f2c2be', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '6adc793c-f5cc-4e4b-b2bd-906ae1f2c2be', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:34:00,001: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:34:00,007: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '7ab0f7b2-2a26-424a-9918-076923f4e78b', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '7ab0f7b2-2a26-424a-9918-076923f4e78b', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+[2025-09-22 22:35:00,000: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:35:00,006: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '0624830a-b416-442e-9879-e4aeb1610c2f', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '0624830a-b416-442e-9879-e4aeb1610c2f', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+2025-09-22 22:35:32,369 [INFO] django.server: "POST /login/ HTTP/1.1" 302 0
+2025-09-22 22:35:32,376 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-22 22:35:34,817 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3947
+2025-09-22 22:35:42,796 [INFO] app: Snapshot schedule deleted: MOVE-VM-0
+2025-09-22 22:35:42,799 [INFO] django.server: "POST /snapshot-schedules/94/delete/ HTTP/1.1" 302 0
+2025-09-22 22:35:42,804 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3031
+2025-09-22 22:35:45,230 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-22 22:35:46,323 [INFO] django.server: "GET /pc/ HTTP/1.1" 200 4459
+2025-09-22 22:35:48,814 [INFO] django.server: "GET /past_snapshots/ HTTP/1.1" 200 8269
+2025-09-22 22:35:53,373 [INFO] django.server: "GET /failed_snapshots/ HTTP/1.1" 200 3926
+[2025-09-22 22:36:00,005: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:36:00,013: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': '5c710984-34e0-4d4d-a311-6c368ed2ecf4', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': '5c710984-34e0-4d4d-a311-6c368ed2ecf4', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'
+2025-09-22 22:36:04,540 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 200 3031
+2025-09-22 22:36:06,270 [INFO] django.server: "GET /logout/ HTTP/1.1" 302 0
+2025-09-22 22:36:06,276 [INFO] django.server: "GET /login/ HTTP/1.1" 200 3483
+2025-09-22 22:36:10,536 [INFO] django.server: "GET /snapshot-schedules/ HTTP/1.1" 302 0
+2025-09-22 22:36:10,542 [INFO] django.server: "GET /login/?next=/snapshot-schedules/ HTTP/1.1" 200 3483
+2025-09-22 22:36:16,061 [INFO] django.server: "POST /login/ HTTP/1.1" 302 0
+2025-09-22 22:36:16,069 [INFO] django.server: "GET / HTTP/1.1" 200 3877
+2025-09-22 22:36:19,921 [INFO] django.server: "GET /pc/ HTTP/1.1" 200 4459
+[2025-09-22 22:37:00,022: INFO/MainProcess] Scheduler: Sending due task check_ss_task (app.views.check_ss)
+[2025-09-22 22:37:00,028: ERROR/MainProcess] Received unregistered task of type 'app.views.check_ss'.
+The message has been ignored and discarded.
+
+Did you remember to import the module containing this task?
+Or maybe you're using relative imports?
+
+Please see
+https://docs.celeryq.dev/en/latest/internals/protocol.html
+for more information.
+
+The full contents of the message body was:
+b'[[], {}, {"callbacks": null, "errbacks": null, "chain": null, "chord": null}]' (77b)
+
+The full contents of the message headers:
+{'lang': 'py', 'task': 'app.views.check_ss', 'id': 'b66131ad-84d6-409c-836f-7852a3e3d62e', 'shadow': None, 'eta': None, 'expires': None, 'group': None, 'group_index': None, 'retries': 0, 'timelimit': [None, None], 'root_id': 'b66131ad-84d6-409c-836f-7852a3e3d62e', 'parent_id': None, 'argsrepr': '()', 'kwargsrepr': '{}', 'origin': 'gen1808@D4X40T6H9Y', 'ignore_result': False, 'replaced_task_nesting': 0, 'stamped_headers': None, 'stamps': {}}
+
+The delivery info for this task is:
+{'exchange': '', 'routing_key': 'celery'}
+Traceback (most recent call last):
+  File "/Users/rushabh.jain/Desktop/my projects/snapshots_by_api/venv/lib/python3.12/site-packages/celery/worker/consumer/consumer.py", line 659, in on_task_received
+    strategy = strategies[type_]
+               ~~~~~~~~~~^^^^^^^
+KeyError: 'app.views.check_ss'

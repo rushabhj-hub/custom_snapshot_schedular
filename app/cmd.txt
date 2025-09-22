@@ -1,6 +1,7 @@
 dev (MAC os)
 
 redis-server --daemonize yes
+# redis-cli ping
 
 source ../venv/bin/activate
 
